@@ -1,0 +1,48 @@
+body {
+    background-color: lightblue;
+    color: red;
+    text-align: center;
+}
+
+main {
+    border: 20px;
+}
+
+footer {
+    color: black;
+    border: 20px;
+}
+
+#Western {
+    padding: 5px;
+    border: black;
+    border-radius: 10px solid black;
+    margin: auto;
+    box-shadow: red;
+    color: black;
+}
+
+#North {
+    color: green;
+}
+
+#South {
+    color: blue;
+}
+
+#East {
+    color: orange;
+}
+
+#main {
+    margin-top: 50px;
+    border: 50px;
+    border-radius: 50px;
+}
+
+#Top {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    bottom: 0%;
+}
